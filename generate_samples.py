@@ -15,7 +15,7 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 sys.path.insert(0, MODEL_DIR)
 from run import Mithi, SR  # noqa: E402
 
-TEXT = "आज मौसम कितना अच्छा है! चलो, शाम को कहीं बाहर घूमने चलते हैं।"
+TEXT = "मुझे लगता है कि हमें आज ही अपना काम पूरा कर लेना चाहिए।"
 
 SAMPLES = [
     ("charvi", os.path.join(OUTPUT_DIR, "test_female.wav")),
