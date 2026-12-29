@@ -1,0 +1,39 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Downloaded Hugging Face model, weights, and caches
+mithi-v1-edge/
+.cache/
+*.safetensors
+*.bin
+*.onnx
+*.onnx.gz
+
+# Generated audio/video outputs (keep Test A reference samples only)
+*.wav
+*.mp3
+*.mp4
+!test_outputs/test_female.wav
+!test_outputs/test_male.wav
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Windows / OneDrive / IDE files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.log
+
+# Pre-existing empty nested folder
+DubVerse-AI/

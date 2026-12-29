@@ -1,0 +1,17 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core Mithi v1 Edge dependencies (CPU-only build; PyTorch <2.16 preserves torch.jit.script needed by misaki[en] -> curated-transformers)
+torch==2.15.0+cpu
+transformers==5.27.1
+safetensors==0.8.0
+sentencepiece==0.2.3
+numpy==2.4.6
+soundfile==0.14.0
+huggingface_hub==2.8.0
+
+# Text normalisation and grapheme-to-phoneme (G2P)
+misaki[en]==0.9.4
+espeakng-loader==0.2.4
+phonemizer-fork==3.3.2
+spacy==3.8.21
+num2words==0.5.14
