@@ -1,0 +1,57 @@
+{
+  "audio_file": "diarization/input/test1_single_jfk.wav",
+  "audio_duration_sec": 11.0,
+  "sample_rate": 16000,
+  "runtime": "sherpa-onnx==2.0.4",
+  "segmentation_model": "model.int8.onnx",
+  "embedding_model": "3dspeaker_speech_eres2net_sv_en_voxceleb_16k.onnx",
+  "cpu_threads": 4,
+  "requested_num_speakers": -1,
+  "clustering_threshold": 0.5,
+  "min_duration_on": 0.3,
+  "min_duration_off": 0.5,
+  "num_speakers": 1,
+  "speakers": [
+    "SPEAKER_00"
+  ],
+  "num_segments": 4,
+  "decode_sec": 0.117,
+  "model_load_sec": 0.72,
+  "diarize_sec": 0.514,
+  "rtf": 0.047,
+  "peak_rss_mb": 183.7,
+  "segments": [
+    {
+      "id": 0,
+      "speaker": "SPEAKER_00",
+      "speaker_index": 0,
+      "start": 0.284,
+      "end": 2.107,
+      "duration": 1.823
+    },
+    {
+      "id": 1,
+      "speaker": "SPEAKER_00",
+      "speaker_index": 0,
+      "start": 3.254,
+      "end": 4.351,
+      "duration": 1.097
+    },
+    {
+      "id": 2,
+      "speaker": "SPEAKER_00",
+      "speaker_index": 0,
+      "start": 5.363,
+      "end": 7.54,
+      "duration": 2.177
+    },
+    {
+      "id": 3,
+      "speaker": "SPEAKER_00",
+      "speaker_index": 0,
+      "start": 8.131,
+      "end": 10.426,
+      "duration": 2.295
+    }
+  ]
+}

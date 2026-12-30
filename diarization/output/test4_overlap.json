@@ -1,0 +1,42 @@
+{
+  "audio_file": "diarization/input/test4_overlap.wav",
+  "audio_duration_sec": 4.975,
+  "sample_rate": 16000,
+  "runtime": "sherpa-onnx==2.0.4",
+  "segmentation_model": "model.int8.onnx",
+  "embedding_model": "3dspeaker_speech_eres2net_sv_en_voxceleb_16k.onnx",
+  "cpu_threads": 4,
+  "requested_num_speakers": -1,
+  "clustering_threshold": 0.5,
+  "min_duration_on": 0.3,
+  "min_duration_off": 0.5,
+  "num_speakers": 2,
+  "speakers": [
+    "SPEAKER_00",
+    "SPEAKER_01"
+  ],
+  "num_segments": 2,
+  "decode_sec": 0.085,
+  "model_load_sec": 2.219,
+  "diarize_sec": 0.209,
+  "rtf": 0.042,
+  "peak_rss_mb": 122.33,
+  "segments": [
+    {
+      "id": 0,
+      "speaker": "SPEAKER_00",
+      "speaker_index": 0,
+      "start": 0.031,
+      "end": 3.49,
+      "duration": 3.459
+    },
+    {
+      "id": 1,
+      "speaker": "SPEAKER_01",
+      "speaker_index": 1,
+      "start": 1.516,
+      "end": 4.908,
+      "duration": 3.392
+    }
+  ]
+}

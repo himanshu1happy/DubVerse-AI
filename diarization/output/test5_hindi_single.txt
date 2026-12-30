@@ -1,0 +1,15 @@
+DubVerse AI — Phase 4 Speaker Diarization
+Audio File       : diarization/input/test5_hindi_single.wav
+Audio Duration   : 3.600 s
+Segmentation     : model.int8.onnx
+Embedding        : 3dspeaker_speech_eres2net_sv_en_voxceleb_16k.onnx
+CPU Config       : provider=cpu, threads=4
+Clustering       : num_speakers=-1 (auto), threshold=0.5
+Speakers Found   : 1
+Segments Found   : 1
+Model Load Time  : 2.305 s
+Diarization Time : 0.249 s (RTF=0.069)
+Peak RSS Memory  : 122.09 MiB
+
+--- Speaker Turns ---
+[00] SPEAKER_00 | 0.031s -> 3.592s (duration=3.561s)

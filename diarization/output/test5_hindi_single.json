@@ -1,0 +1,33 @@
+{
+  "audio_file": "diarization/input/test5_hindi_single.wav",
+  "audio_duration_sec": 3.6,
+  "sample_rate": 16000,
+  "runtime": "sherpa-onnx==2.0.4",
+  "segmentation_model": "model.int8.onnx",
+  "embedding_model": "3dspeaker_speech_eres2net_sv_en_voxceleb_16k.onnx",
+  "cpu_threads": 4,
+  "requested_num_speakers": -1,
+  "clustering_threshold": 0.5,
+  "min_duration_on": 0.3,
+  "min_duration_off": 0.5,
+  "num_speakers": 1,
+  "speakers": [
+    "SPEAKER_00"
+  ],
+  "num_segments": 1,
+  "decode_sec": 0.076,
+  "model_load_sec": 2.305,
+  "diarize_sec": 0.249,
+  "rtf": 0.069,
+  "peak_rss_mb": 122.09,
+  "segments": [
+    {
+      "id": 0,
+      "speaker": "SPEAKER_00",
+      "speaker_index": 0,
+      "start": 0.031,
+      "end": 3.592,
+      "duration": 3.561
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+DubVerse AI — Phase 4 Speaker Diarization
+Audio File       : diarization/input/test4_overlap.wav
+Audio Duration   : 4.975 s
+Segmentation     : model.int8.onnx
+Embedding        : 3dspeaker_speech_eres2net_sv_en_voxceleb_16k.onnx
+CPU Config       : provider=cpu, threads=4
+Clustering       : num_speakers=-1 (auto), threshold=0.5
+Speakers Found   : 2
+Segments Found   : 2
+Model Load Time  : 2.219 s
+Diarization Time : 0.209 s (RTF=0.042)
+Peak RSS Memory  : 122.33 MiB
+
+--- Speaker Turns ---
+[00] SPEAKER_00 | 0.031s -> 3.490s (duration=3.459s)
+[01] SPEAKER_01 | 1.516s -> 4.908s (duration=3.392s)

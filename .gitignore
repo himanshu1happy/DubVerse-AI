@@ -2,6 +2,7 @@
 .venv/
 .venv_stt/
 .venv_translate/
+.venv_diarization/
 venv/
 env/
 
@@ -11,9 +12,10 @@ __pycache__/
 *$py.class
 .pytest_cache/
 
-# Downloaded Hugging Face model, weights, and caches
+# Downloaded Hugging Face / ONNX models and caches
 mithi-v1-edge/
 stt/models/
+diarization/models/
 .cache/
 *.safetensors
 *.bin
@@ -32,8 +34,24 @@ stt/models/
 !test_outputs/test_female.wav
 !test_outputs/test_male.wav
 stt/input/
+diarization/input/
 stt/output/*.txt
 !stt/output/transcript_en.txt
+diarization/output/*
+!diarization/output/test1_wav.json
+!diarization/output/test1_wav.txt
+!diarization/output/test1_mp3.json
+!diarization/output/test1_mp3.txt
+!diarization/output/test2_auto.json
+!diarization/output/test2_auto.txt
+!diarization/output/test2_fixed2.json
+!diarization/output/test2_fixed2.txt
+!diarization/output/test3_pauses.json
+!diarization/output/test3_pauses.txt
+!diarization/output/test4_overlap.json
+!diarization/output/test4_overlap.txt
+!diarization/output/test5_hindi_single.json
+!diarization/output/test5_hindi_single.txt
 
 # Environment variables & secrets
 .env
