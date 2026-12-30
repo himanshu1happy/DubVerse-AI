@@ -1,0 +1,14 @@
+DubVerse AI — Phase 2 STT Transcript
+Input Audio   : C:\Users\HIMANSHU\OneDrive\Desktop\DubVerse AI\stt\input\jfk.flac
+Model         : small (faster-whisper / CTranslate2)
+CPU Config    : device=cpu, compute_type=int8, cpu_threads=4, vad_filter=True
+Language      : en (prob=1.00)
+Audio Length  : 11.00 s
+Model Load    : 1.86 s
+Transcribe    : 1.64 s
+
+--- Timestamped Segments ---
+[00:00.00 -> 00:11.00] And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+--- Full Transcript ---
+And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country.

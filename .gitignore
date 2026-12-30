@@ -1,5 +1,6 @@
 # Python virtual environments
 .venv/
+.venv_stt/
 venv/
 env/
 
@@ -11,18 +12,27 @@ __pycache__/
 
 # Downloaded Hugging Face model, weights, and caches
 mithi-v1-edge/
+stt/models/
 .cache/
 *.safetensors
 *.bin
 *.onnx
 *.onnx.gz
 
-# Generated audio/video outputs (keep Test A reference samples only)
+# Generated audio/video inputs & outputs (keep Test A reference samples and Test B reference transcript only)
 *.wav
 *.mp3
 *.mp4
+*.flac
+*.m4a
+*.webm
+*.ogg
+*.aac
 !test_outputs/test_female.wav
 !test_outputs/test_male.wav
+stt/input/
+stt/output/*.txt
+!stt/output/transcript_en.txt
 
 # Environment variables & secrets
 .env
