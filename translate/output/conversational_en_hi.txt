@@ -1,0 +1,25 @@
+DubVerse AI — Phase 3 Hindi Translation
+Source File      : translate/input/conversational_en.txt
+Model            : gemini-3.5-flash-lite
+Segments         : 5
+Translation Time : 2.09 s
+
+--- Translated Segments ---
+[0]
+  EN: Hey, are you ready to leave? We are already running ten minutes late.
+  HI: सुनो, क्या तुम चलने के लिए तैयार हो? हम पहले से ही दस मिनट लेट हो रहे हैं।
+[1]
+  EN: Almost! I just need to grab my keys and shut down the laptop.
+  HI: बस थोड़ा सा! मुझे अपनी चाबियाँ लेनी हैं और लैपटॉप बंद करना है।
+[2]
+  EN: No worries, take your time. Did you check if the traffic is bad on the highway?
+  HI: कोई बात नहीं, आराम से करो। क्या तुमने चेक किया कि हाईवे पर ट्रैफिक कैसा है?
+[3]
+  EN: Yeah, it looks pretty heavy near the bridge, so we should probably take the side road instead.
+  HI: हाँ, पुल के पास काफी जाम लग रहा है, इसलिए शायद हमें शॉर्टकट वाले रास्ते से जाना चाहिए।
+[4]
+  EN: Good idea. Let's grab some coffee on the way if we have a few minutes.
+  HI: अच्छी बात है। अगर हमारे पास थोड़ा समय हुआ तो रास्ते में कॉफी ले लेंगे।
+
+--- Full Hindi Dialogue ---
+सुनो, क्या तुम चलने के लिए तैयार हो? हम पहले से ही दस मिनट लेट हो रहे हैं। बस थोड़ा सा! मुझे अपनी चाबियाँ लेनी हैं और लैपटॉप बंद करना है। कोई बात नहीं, आराम से करो। क्या तुमने चेक किया कि हाईवे पर ट्रैफिक कैसा है? हाँ, पुल के पास काफी जाम लग रहा है, इसलिए शायद हमें शॉर्टकट वाले रास्ते से जाना चाहिए। अच्छी बात है। अगर हमारे पास थोड़ा समय हुआ तो रास्ते में कॉफी ले लेंगे।

@@ -1,0 +1,16 @@
+DubVerse AI — Phase 3 Hindi Translation
+Source File      : stt/output/jfk_29s.txt
+Model            : gemini-3.5-flash-lite
+Segments         : 2
+Translation Time : 2.13 s
+
+--- Translated Segments ---
+[0] [00:00.18 -> 00:10.18] (10.00s)
+  EN: And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+  HI: और इसलिए, मेरे प्यारे अमेरिकियों, यह मत पूछिए कि आपका देश आपके लिए क्या कर सकता है, बल्कि यह पूछिए कि आप अपने देश के लिए क्या कर सकते हैं।
+[1] [00:10.18 -> 00:28.32] (18.14s)
+  EN: My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+  HI: दुनिया के मेरे हमवतन नागरिकों, यह मत पूछिए कि अमेरिका आपके लिए क्या करेगा, बल्कि यह पूछिए कि हम सब मिलकर इंसान की आज़ादी के लिए क्या कर सकते हैं।
+
+--- Full Hindi Dialogue ---
+और इसलिए, मेरे प्यारे अमेरिकियों, यह मत पूछिए कि आपका देश आपके लिए क्या कर सकता है, बल्कि यह पूछिए कि आप अपने देश के लिए क्या कर सकते हैं। दुनिया के मेरे हमवतन नागरिकों, यह मत पूछिए कि अमेरिका आपके लिए क्या करेगा, बल्कि यह पूछिए कि हम सब मिलकर इंसान की आज़ादी के लिए क्या कर सकते हैं।

@@ -1,0 +1,61 @@
+{
+  "source_file": "translate/input/conversational_en.txt",
+  "source_language": "en",
+  "target_language": "hi",
+  "translator": "gemini-3.5-flash-lite",
+  "has_timestamps": false,
+  "segment_count": 5,
+  "translation_time_sec": 2.09,
+  "segments": [
+    {
+      "id": 0,
+      "start_ts": null,
+      "end_ts": null,
+      "start": null,
+      "end": null,
+      "duration": null,
+      "en_text": "Hey, are you ready to leave? We are already running ten minutes late.",
+      "hi_text": "सुनो, क्या तुम चलने के लिए तैयार हो? हम पहले से ही दस मिनट लेट हो रहे हैं।"
+    },
+    {
+      "id": 1,
+      "start_ts": null,
+      "end_ts": null,
+      "start": null,
+      "end": null,
+      "duration": null,
+      "en_text": "Almost! I just need to grab my keys and shut down the laptop.",
+      "hi_text": "बस थोड़ा सा! मुझे अपनी चाबियाँ लेनी हैं और लैपटॉप बंद करना है।"
+    },
+    {
+      "id": 2,
+      "start_ts": null,
+      "end_ts": null,
+      "start": null,
+      "end": null,
+      "duration": null,
+      "en_text": "No worries, take your time. Did you check if the traffic is bad on the highway?",
+      "hi_text": "कोई बात नहीं, आराम से करो। क्या तुमने चेक किया कि हाईवे पर ट्रैफिक कैसा है?"
+    },
+    {
+      "id": 3,
+      "start_ts": null,
+      "end_ts": null,
+      "start": null,
+      "end": null,
+      "duration": null,
+      "en_text": "Yeah, it looks pretty heavy near the bridge, so we should probably take the side road instead.",
+      "hi_text": "हाँ, पुल के पास काफी जाम लग रहा है, इसलिए शायद हमें शॉर्टकट वाले रास्ते से जाना चाहिए।"
+    },
+    {
+      "id": 4,
+      "start_ts": null,
+      "end_ts": null,
+      "start": null,
+      "end": null,
+      "duration": null,
+      "en_text": "Good idea. Let's grab some coffee on the way if we have a few minutes.",
+      "hi_text": "अच्छी बात है। अगर हमारे पास थोड़ा समय हुआ तो रास्ते में कॉफी ले लेंगे।"
+    }
+  ]
+}

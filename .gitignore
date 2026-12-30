@@ -1,6 +1,7 @@
 # Python virtual environments
 .venv/
 .venv_stt/
+.venv_translate/
 venv/
 env/
 

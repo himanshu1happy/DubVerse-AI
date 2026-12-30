@@ -1,0 +1,31 @@
+{
+  "source_file": "stt/output/jfk_29s.txt",
+  "source_language": "en",
+  "target_language": "hi",
+  "translator": "gemini-3.5-flash-lite",
+  "has_timestamps": true,
+  "segment_count": 2,
+  "translation_time_sec": 2.13,
+  "segments": [
+    {
+      "id": 0,
+      "start_ts": "00:00.18",
+      "end_ts": "00:10.18",
+      "start": 0.18,
+      "end": 10.18,
+      "duration": 10.0,
+      "en_text": "And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.",
+      "hi_text": "और इसलिए, मेरे प्यारे अमेरिकियों, यह मत पूछिए कि आपका देश आपके लिए क्या कर सकता है, बल्कि यह पूछिए कि आप अपने देश के लिए क्या कर सकते हैं।"
+    },
+    {
+      "id": 1,
+      "start_ts": "00:10.18",
+      "end_ts": "00:28.32",
+      "start": 10.18,
+      "end": 28.32,
+      "duration": 18.14,
+      "en_text": "My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.",
+      "hi_text": "दुनिया के मेरे हमवतन नागरिकों, यह मत पूछिए कि अमेरिका आपके लिए क्या करेगा, बल्कि यह पूछिए कि हम सब मिलकर इंसान की आज़ादी के लिए क्या कर सकते हैं।"
+    }
+  ]
+}

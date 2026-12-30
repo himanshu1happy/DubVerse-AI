@@ -1,0 +1,13 @@
+DubVerse AI — Phase 3 Hindi Translation
+Source File      : stt/output/transcript_en.txt
+Model            : gemini-3.5-flash-lite
+Segments         : 1
+Translation Time : 3.29 s
+
+--- Translated Segments ---
+[0] [00:00.00 -> 00:11.00] (11.00s)
+  EN: And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+  HI: और इसलिए मेरे प्यारे अमेरिकियों, यह मत पूछिए कि आपका देश आपके लिए क्या कर सकता है, बल्कि यह पूछिए कि आप अपने देश के लिए क्या कर सकते हैं।
+
+--- Full Hindi Dialogue ---
+और इसलिए मेरे प्यारे अमेरिकियों, यह मत पूछिए कि आपका देश आपके लिए क्या कर सकता है, बल्कि यह पूछिए कि आप अपने देश के लिए क्या कर सकते हैं।
