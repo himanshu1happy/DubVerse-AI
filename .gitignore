@@ -48,3 +48,6 @@ desktop.ini
 
 # Pre-existing empty nested folder
 DubVerse-AI/
+
+# Local scratch test script
+test_gemini.py
