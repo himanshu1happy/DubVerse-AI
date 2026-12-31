@@ -1,0 +1,326 @@
+{
+  "audio_file": "diarization/input/test2_two_speakers.wav",
+  "audio_duration_sec": 15.95,
+  "sample_rate": 16000,
+  "model": "superb/hubert-base-superb-er",
+  "cpu_threads": 4,
+  "confidence_threshold": 0.55,
+  "window_sec": 5.0,
+  "window_overlap_sec": 1.0,
+  "mode": "segments",
+  "num_segments": 6,
+  "emotion_counts": {
+    "neutral": 6
+  },
+  "status_counts": {
+    "uncertain": 5,
+    "confident": 1
+  },
+  "decode_sec": 0.015,
+  "model_load_sec": 0.37,
+  "infer_sec": 2.767,
+  "rtf": 0.173,
+  "peak_rss_mb": 777.57,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.031,
+      "end": 3.558,
+      "duration": 3.527,
+      "speaker": "SPEAKER_00",
+      "emotion": "neutral",
+      "raw_emotion": "neutral",
+      "status": "uncertain",
+      "confidence": 0.5462,
+      "low_confidence": true,
+      "fallback_applied": false,
+      "note": null,
+      "scores": {
+        "neutral": 0.5462,
+        "happy": 0.3442,
+        "angry": 0.0924,
+        "sad": 0.0172
+      },
+      "window_status_counts": {
+        "confident": 0,
+        "uncertain": 1,
+        "skipped_short_or_silent": 0
+      },
+      "num_windows": 1,
+      "windows": [
+        {
+          "window_id": 0,
+          "start": 0.031,
+          "end": 3.558,
+          "duration": 3.527,
+          "emotion": "neutral",
+          "raw_emotion": "neutral",
+          "status": "uncertain",
+          "confidence": 0.5462,
+          "low_confidence": true,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.5462,
+            "happy": 0.3442,
+            "angry": 0.0924,
+            "sad": 0.0172
+          },
+          "owned_start": 0.031,
+          "owned_end": 3.558,
+          "effective_duration": 3.527
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.25,
+      "end": 7.625,
+      "duration": 3.375,
+      "speaker": "SPEAKER_01",
+      "emotion": "neutral",
+      "raw_emotion": "neutral",
+      "status": "uncertain",
+      "confidence": 0.4523,
+      "low_confidence": true,
+      "fallback_applied": false,
+      "note": null,
+      "scores": {
+        "neutral": 0.4523,
+        "happy": 0.4214,
+        "angry": 0.1189,
+        "sad": 0.0075
+      },
+      "window_status_counts": {
+        "confident": 0,
+        "uncertain": 1,
+        "skipped_short_or_silent": 0
+      },
+      "num_windows": 1,
+      "windows": [
+        {
+          "window_id": 0,
+          "start": 4.25,
+          "end": 7.625,
+          "duration": 3.375,
+          "emotion": "neutral",
+          "raw_emotion": "neutral",
+          "status": "uncertain",
+          "confidence": 0.4523,
+          "low_confidence": true,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.4523,
+            "happy": 0.4214,
+            "angry": 0.1189,
+            "sad": 0.0075
+          },
+          "owned_start": 4.25,
+          "owned_end": 7.625,
+          "effective_duration": 3.375
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.688,
+      "end": 5.498,
+      "duration": 0.81,
+      "speaker": "SPEAKER_00",
+      "emotion": "neutral",
+      "raw_emotion": "happy",
+      "status": "uncertain",
+      "confidence": 0.5258,
+      "low_confidence": true,
+      "fallback_applied": true,
+      "note": null,
+      "scores": {
+        "neutral": 0.397,
+        "happy": 0.5258,
+        "angry": 0.0674,
+        "sad": 0.0097
+      },
+      "window_status_counts": {
+        "confident": 0,
+        "uncertain": 1,
+        "skipped_short_or_silent": 0
+      },
+      "num_windows": 1,
+      "windows": [
+        {
+          "window_id": 0,
+          "start": 4.688,
+          "end": 5.498,
+          "duration": 0.81,
+          "emotion": "neutral",
+          "raw_emotion": "happy",
+          "status": "uncertain",
+          "confidence": 0.5258,
+          "low_confidence": true,
+          "fallback_applied": true,
+          "note": null,
+          "scores": {
+            "neutral": 0.397,
+            "happy": 0.5258,
+            "angry": 0.0674,
+            "sad": 0.0097
+          },
+          "owned_start": 4.688,
+          "owned_end": 5.498,
+          "effective_duration": 0.81
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.283,
+      "end": 11.827,
+      "duration": 3.544,
+      "speaker": "SPEAKER_00",
+      "emotion": "neutral",
+      "raw_emotion": "neutral",
+      "status": "uncertain",
+      "confidence": 0.54,
+      "low_confidence": true,
+      "fallback_applied": false,
+      "note": null,
+      "scores": {
+        "neutral": 0.54,
+        "happy": 0.3449,
+        "angry": 0.0974,
+        "sad": 0.0177
+      },
+      "window_status_counts": {
+        "confident": 0,
+        "uncertain": 1,
+        "skipped_short_or_silent": 0
+      },
+      "num_windows": 1,
+      "windows": [
+        {
+          "window_id": 0,
+          "start": 8.283,
+          "end": 11.827,
+          "duration": 3.544,
+          "emotion": "neutral",
+          "raw_emotion": "neutral",
+          "status": "uncertain",
+          "confidence": 0.54,
+          "low_confidence": true,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.54,
+            "happy": 0.3449,
+            "angry": 0.0974,
+            "sad": 0.0177
+          },
+          "owned_start": 8.283,
+          "owned_end": 11.827,
+          "effective_duration": 3.544
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 12.485,
+      "end": 13.801,
+      "duration": 1.316,
+      "speaker": "SPEAKER_00",
+      "emotion": "neutral",
+      "raw_emotion": "happy",
+      "status": "uncertain",
+      "confidence": 0.5271,
+      "low_confidence": true,
+      "fallback_applied": true,
+      "note": null,
+      "scores": {
+        "neutral": 0.3702,
+        "happy": 0.5271,
+        "angry": 0.0956,
+        "sad": 0.0071
+      },
+      "window_status_counts": {
+        "confident": 0,
+        "uncertain": 1,
+        "skipped_short_or_silent": 0
+      },
+      "num_windows": 1,
+      "windows": [
+        {
+          "window_id": 0,
+          "start": 12.485,
+          "end": 13.801,
+          "duration": 1.316,
+          "emotion": "neutral",
+          "raw_emotion": "happy",
+          "status": "uncertain",
+          "confidence": 0.5271,
+          "low_confidence": true,
+          "fallback_applied": true,
+          "note": null,
+          "scores": {
+            "neutral": 0.3702,
+            "happy": 0.5271,
+            "angry": 0.0956,
+            "sad": 0.0071
+          },
+          "owned_start": 12.485,
+          "owned_end": 13.801,
+          "effective_duration": 1.316
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.801,
+      "end": 15.893,
+      "duration": 2.092,
+      "speaker": "SPEAKER_01",
+      "emotion": "neutral",
+      "raw_emotion": "neutral",
+      "status": "confident",
+      "confidence": 0.6027,
+      "low_confidence": false,
+      "fallback_applied": false,
+      "note": null,
+      "scores": {
+        "neutral": 0.6027,
+        "happy": 0.2622,
+        "angry": 0.1302,
+        "sad": 0.0049
+      },
+      "window_status_counts": {
+        "confident": 1,
+        "uncertain": 0,
+        "skipped_short_or_silent": 0
+      },
+      "num_windows": 1,
+      "windows": [
+        {
+          "window_id": 0,
+          "start": 13.801,
+          "end": 15.893,
+          "duration": 2.092,
+          "emotion": "neutral",
+          "raw_emotion": "neutral",
+          "status": "confident",
+          "confidence": 0.6027,
+          "low_confidence": false,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.6027,
+            "happy": 0.2622,
+            "angry": 0.1302,
+            "sad": 0.0049
+          },
+          "owned_start": 13.801,
+          "owned_end": 15.893,
+          "effective_duration": 2.092
+        }
+      ]
+    }
+  ]
+}

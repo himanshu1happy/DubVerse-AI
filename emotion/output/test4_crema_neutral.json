@@ -1,0 +1,74 @@
+{
+  "audio_file": "emotion/input/crema_m_neu.wav",
+  "audio_duration_sec": 1.602,
+  "sample_rate": 16000,
+  "model": "superb/hubert-base-superb-er",
+  "cpu_threads": 4,
+  "confidence_threshold": 0.55,
+  "window_sec": 5.0,
+  "window_overlap_sec": 1.0,
+  "mode": "full_clip",
+  "num_segments": 1,
+  "emotion_counts": {
+    "neutral": 1
+  },
+  "status_counts": {
+    "confident": 1
+  },
+  "decode_sec": 0.016,
+  "model_load_sec": 0.361,
+  "infer_sec": 0.436,
+  "rtf": 0.272,
+  "peak_rss_mb": 731.52,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 1.602,
+      "duration": 1.602,
+      "emotion": "neutral",
+      "raw_emotion": "neutral",
+      "status": "confident",
+      "confidence": 0.6079,
+      "low_confidence": false,
+      "fallback_applied": false,
+      "note": null,
+      "scores": {
+        "neutral": 0.6079,
+        "happy": 0.2195,
+        "angry": 0.1465,
+        "sad": 0.0261
+      },
+      "window_status_counts": {
+        "confident": 1,
+        "uncertain": 0,
+        "skipped_short_or_silent": 0
+      },
+      "num_windows": 1,
+      "windows": [
+        {
+          "window_id": 0,
+          "start": 0.0,
+          "end": 1.602,
+          "duration": 1.602,
+          "emotion": "neutral",
+          "raw_emotion": "neutral",
+          "status": "confident",
+          "confidence": 0.6079,
+          "low_confidence": false,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.6079,
+            "happy": 0.2195,
+            "angry": 0.1465,
+            "sad": 0.0261
+          },
+          "owned_start": 0.0,
+          "owned_end": 1.602,
+          "effective_duration": 1.602
+        }
+      ]
+    }
+  ]
+}

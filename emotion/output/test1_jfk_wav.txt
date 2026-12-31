@@ -1,0 +1,20 @@
+DubVerse AI — Phase 5 Speech Emotion Recognition
+Audio File           : diarization/input/test1_single_jfk.wav
+Audio Duration       : 11.000 s
+Model                : superb/hubert-base-superb-er
+CPU Config           : device=cpu, threads=4
+Confidence Threshold : 0.55 (below -> uncertain + neutral fallback)
+Windowing Config     : max=5.0s, overlap=1.0s
+Mode                 : full_clip
+Segments Analyzed    : 1
+Emotion Summary      : neutral=1
+Status Summary       : uncertain=1
+Model Load Time      : 0.318 s
+Inference Time       : 1.212 s (RTF=0.110)
+Peak RSS Memory      : 819.82 MiB
+
+--- Segment Emotions ---
+[00] 0.000s -> 11.000s (11.000s, windows=3 [c=1, u=2, s=0]) | NEUTRAL [uncertain, conf=0.509] (raw=angry -> fallback=neutral) | neutral=0.159, happy=0.304, angry=0.509, sad=0.028
+    - win[00] 0.000s -> 5.000s (dur=5.000s, owned=4.500s) | NEUTRAL [uncertain, conf=0.455] (raw=angry -> neutral) | neutral=0.158, happy=0.373, angry=0.455, sad=0.014
+    - win[01] 4.000s -> 9.000s (dur=5.000s, owned=4.000s) | ANGRY [confident, conf=0.636] | neutral=0.108, happy=0.214, angry=0.636, sad=0.042
+    - win[02] 8.000s -> 11.000s (dur=3.000s, owned=2.500s) | NEUTRAL [uncertain, conf=0.402] (raw=angry -> neutral) | neutral=0.243, happy=0.324, angry=0.402, sad=0.031

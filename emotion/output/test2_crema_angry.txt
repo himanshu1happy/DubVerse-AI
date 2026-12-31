@@ -1,0 +1,17 @@
+DubVerse AI — Phase 5 Speech Emotion Recognition
+Audio File           : emotion/input/crema_f_ang.wav
+Audio Duration       : 2.736 s
+Model                : superb/hubert-base-superb-er
+CPU Config           : device=cpu, threads=4
+Confidence Threshold : 0.55 (below -> uncertain + neutral fallback)
+Windowing Config     : max=5.0s, overlap=1.0s
+Mode                 : full_clip
+Segments Analyzed    : 1
+Emotion Summary      : angry=1
+Status Summary       : confident=1
+Model Load Time      : 0.456 s
+Inference Time       : 0.618 s (RTF=0.226)
+Peak RSS Memory      : 722.25 MiB
+
+--- Segment Emotions ---
+[00] 0.000s -> 2.736s (2.736s, windows=1 [c=1, u=0, s=0]) | ANGRY [confident, conf=0.956] | neutral=0.019, happy=0.022, angry=0.956, sad=0.003

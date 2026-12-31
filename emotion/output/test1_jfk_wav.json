@@ -1,0 +1,118 @@
+{
+  "audio_file": "diarization/input/test1_single_jfk.wav",
+  "audio_duration_sec": 11.0,
+  "sample_rate": 16000,
+  "model": "superb/hubert-base-superb-er",
+  "cpu_threads": 4,
+  "confidence_threshold": 0.55,
+  "window_sec": 5.0,
+  "window_overlap_sec": 1.0,
+  "mode": "full_clip",
+  "num_segments": 1,
+  "emotion_counts": {
+    "neutral": 1
+  },
+  "status_counts": {
+    "uncertain": 1
+  },
+  "decode_sec": 0.017,
+  "model_load_sec": 0.318,
+  "infer_sec": 1.212,
+  "rtf": 0.11,
+  "peak_rss_mb": 819.82,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 11.0,
+      "duration": 11.0,
+      "emotion": "neutral",
+      "raw_emotion": "angry",
+      "status": "uncertain",
+      "confidence": 0.5088,
+      "low_confidence": true,
+      "fallback_applied": true,
+      "note": null,
+      "scores": {
+        "neutral": 0.1591,
+        "happy": 0.3041,
+        "angry": 0.5088,
+        "sad": 0.0281
+      },
+      "window_status_counts": {
+        "confident": 1,
+        "uncertain": 2,
+        "skipped_short_or_silent": 0
+      },
+      "num_windows": 3,
+      "windows": [
+        {
+          "window_id": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "duration": 5.0,
+          "emotion": "neutral",
+          "raw_emotion": "angry",
+          "status": "uncertain",
+          "confidence": 0.4545,
+          "low_confidence": true,
+          "fallback_applied": true,
+          "note": null,
+          "scores": {
+            "neutral": 0.158,
+            "happy": 0.3734,
+            "angry": 0.4545,
+            "sad": 0.0142
+          },
+          "owned_start": 0.0,
+          "owned_end": 4.5,
+          "effective_duration": 4.5
+        },
+        {
+          "window_id": 1,
+          "start": 4.0,
+          "end": 9.0,
+          "duration": 5.0,
+          "emotion": "angry",
+          "raw_emotion": "angry",
+          "status": "confident",
+          "confidence": 0.6364,
+          "low_confidence": false,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.1079,
+            "happy": 0.2137,
+            "angry": 0.6364,
+            "sad": 0.042
+          },
+          "owned_start": 4.5,
+          "owned_end": 8.5,
+          "effective_duration": 4.0
+        },
+        {
+          "window_id": 2,
+          "start": 8.0,
+          "end": 11.0,
+          "duration": 3.0,
+          "emotion": "neutral",
+          "raw_emotion": "angry",
+          "status": "uncertain",
+          "confidence": 0.4022,
+          "low_confidence": true,
+          "fallback_applied": true,
+          "note": null,
+          "scores": {
+            "neutral": 0.2428,
+            "happy": 0.3242,
+            "angry": 0.4022,
+            "sad": 0.0309
+          },
+          "owned_start": 8.5,
+          "owned_end": 11.0,
+          "effective_duration": 2.5
+        }
+      ]
+    }
+  ]
+}

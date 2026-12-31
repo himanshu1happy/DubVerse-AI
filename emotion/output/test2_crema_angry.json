@@ -1,0 +1,74 @@
+{
+  "audio_file": "emotion/input/crema_f_ang.wav",
+  "audio_duration_sec": 2.736,
+  "sample_rate": 16000,
+  "model": "superb/hubert-base-superb-er",
+  "cpu_threads": 4,
+  "confidence_threshold": 0.55,
+  "window_sec": 5.0,
+  "window_overlap_sec": 1.0,
+  "mode": "full_clip",
+  "num_segments": 1,
+  "emotion_counts": {
+    "angry": 1
+  },
+  "status_counts": {
+    "confident": 1
+  },
+  "decode_sec": 0.023,
+  "model_load_sec": 0.456,
+  "infer_sec": 0.618,
+  "rtf": 0.226,
+  "peak_rss_mb": 722.25,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.736,
+      "duration": 2.736,
+      "emotion": "angry",
+      "raw_emotion": "angry",
+      "status": "confident",
+      "confidence": 0.9561,
+      "low_confidence": false,
+      "fallback_applied": false,
+      "note": null,
+      "scores": {
+        "neutral": 0.0195,
+        "happy": 0.0218,
+        "angry": 0.9561,
+        "sad": 0.0026
+      },
+      "window_status_counts": {
+        "confident": 1,
+        "uncertain": 0,
+        "skipped_short_or_silent": 0
+      },
+      "num_windows": 1,
+      "windows": [
+        {
+          "window_id": 0,
+          "start": 0.0,
+          "end": 2.736,
+          "duration": 2.736,
+          "emotion": "angry",
+          "raw_emotion": "angry",
+          "status": "confident",
+          "confidence": 0.9561,
+          "low_confidence": false,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.0195,
+            "happy": 0.0218,
+            "angry": 0.9561,
+            "sad": 0.0026
+          },
+          "owned_start": 0.0,
+          "owned_end": 2.736,
+          "effective_duration": 2.736
+        }
+      ]
+    }
+  ]
+}

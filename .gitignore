@@ -3,6 +3,7 @@
 .venv_stt/
 .venv_translate/
 .venv_diarization/
+.venv_emotion/
 venv/
 env/
 
@@ -16,6 +17,7 @@ __pycache__/
 mithi-v1-edge/
 stt/models/
 diarization/models/
+emotion/models/
 .cache/
 *.safetensors
 *.bin
@@ -35,6 +37,20 @@ diarization/models/
 !test_outputs/test_male.wav
 stt/input/
 diarization/input/
+emotion/input/
+emotion/output/*
+!emotion/output/test1_jfk_wav.json
+!emotion/output/test1_jfk_wav.txt
+!emotion/output/test2_crema_angry.json
+!emotion/output/test2_crema_angry.txt
+!emotion/output/test3_crema_sad.json
+!emotion/output/test3_crema_sad.txt
+!emotion/output/test4_crema_neutral.json
+!emotion/output/test4_crema_neutral.txt
+!emotion/output/test5_crema_happy.json
+!emotion/output/test5_crema_happy.txt
+!emotion/output/test6_segments.json
+!emotion/output/test6_segments.txt
 stt/output/*.txt
 !stt/output/transcript_en.txt
 diarization/output/*

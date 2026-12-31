@@ -1,0 +1,22 @@
+DubVerse AI — Phase 5 Speech Emotion Recognition
+Audio File           : diarization/input/test2_two_speakers.wav
+Audio Duration       : 15.950 s
+Model                : superb/hubert-base-superb-er
+CPU Config           : device=cpu, threads=4
+Confidence Threshold : 0.55 (below -> uncertain + neutral fallback)
+Windowing Config     : max=5.0s, overlap=1.0s
+Mode                 : segments
+Segments Analyzed    : 6
+Emotion Summary      : neutral=6
+Status Summary       : uncertain=5, confident=1
+Model Load Time      : 0.370 s
+Inference Time       : 2.767 s (RTF=0.173)
+Peak RSS Memory      : 777.57 MiB
+
+--- Segment Emotions ---
+[00] SPEAKER_00 | 0.031s -> 3.558s (3.527s, windows=1 [c=0, u=1, s=0]) | NEUTRAL [uncertain, conf=0.546] | neutral=0.546, happy=0.344, angry=0.092, sad=0.017
+[01] SPEAKER_01 | 4.250s -> 7.625s (3.375s, windows=1 [c=0, u=1, s=0]) | NEUTRAL [uncertain, conf=0.452] | neutral=0.452, happy=0.421, angry=0.119, sad=0.007
+[02] SPEAKER_00 | 4.688s -> 5.498s (0.810s, windows=1 [c=0, u=1, s=0]) | NEUTRAL [uncertain, conf=0.526] (raw=happy -> fallback=neutral) | neutral=0.397, happy=0.526, angry=0.067, sad=0.010
+[03] SPEAKER_00 | 8.283s -> 11.827s (3.544s, windows=1 [c=0, u=1, s=0]) | NEUTRAL [uncertain, conf=0.540] | neutral=0.540, happy=0.345, angry=0.097, sad=0.018
+[04] SPEAKER_00 | 12.485s -> 13.801s (1.316s, windows=1 [c=0, u=1, s=0]) | NEUTRAL [uncertain, conf=0.527] (raw=happy -> fallback=neutral) | neutral=0.370, happy=0.527, angry=0.096, sad=0.007
+[05] SPEAKER_01 | 13.801s -> 15.893s (2.092s, windows=1 [c=1, u=0, s=0]) | NEUTRAL [confident, conf=0.603] | neutral=0.603, happy=0.262, angry=0.130, sad=0.005
