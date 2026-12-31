@@ -62,6 +62,8 @@ pipeline/output/*
 !pipeline/output/test3_two_speaker_dubverse.txt
 !pipeline/output/test4_silence_dubverse.json
 !pipeline/output/test4_silence_dubverse.txt
+dubbing/input/
+dubbing/output/
 stt/output/*.txt
 !stt/output/transcript_en.txt
 diarization/output/*
