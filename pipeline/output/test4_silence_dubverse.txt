@@ -1,0 +1,18 @@
+DubVerse AI — Phase 6 Integrated Pipeline Output
+Audio File       : pipeline/input/test_silence.wav
+Audio Duration   : 2.0 s
+Pipeline Status  : no_speech_detected
+Master Timeline  : stt_segments
+Segments         : 0
+Total Time       : 4.63 s
+Speaker Rule     : share >= 0.55, coverage >= 0.20 (heuristics)
+Emotion Rule     : conf >= 0.55, window=5.0s, overlap=1.0s
+
+--- Stage Status ---
+  stt         : no_speech_detected (time=4.25s)
+  diarization : skipped (detail=no_speech_detected)
+  translation : skipped (detail=no_speech_detected)
+  emotion     : skipped (detail=no_speech_detected)
+
+--- Combined Segments ---
+(No spoken segments detected)

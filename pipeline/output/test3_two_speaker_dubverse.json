@@ -1,0 +1,245 @@
+{
+  "audio_file": "pipeline/input/test_two_speakers_en.wav",
+  "audio_duration_sec": 8.674,
+  "pipeline_status": "completed",
+  "master_timeline": "stt_segments",
+  "config": {
+    "threads": 4,
+    "num_speakers": -1,
+    "speaker_overlap_threshold": 0.55,
+    "min_speaker_overlap_sec": 0.1,
+    "min_speaker_coverage": 0.2,
+    "translation_model": "gemini-3.5-flash-lite",
+    "emotion_confidence_threshold": 0.55,
+    "emotion_window_sec": 5.0,
+    "emotion_window_overlap": 1.0
+  },
+  "total_elapsed_sec": 74.31,
+  "num_segments": 3,
+  "stages": {
+    "stt": {
+      "status": "completed",
+      "elapsed_sec": 18.594,
+      "peak_rss_mb": null,
+      "segment_count": 3
+    },
+    "diarization": {
+      "status": "completed",
+      "elapsed_sec": 4.48,
+      "peak_rss_mb": 122.3,
+      "num_speakers": 2,
+      "turn_count": 3
+    },
+    "translation": {
+      "status": "completed",
+      "elapsed_sec": 12.967,
+      "peak_rss_mb": null,
+      "model": "gemini-3.5-flash-lite",
+      "segment_count": 3
+    },
+    "emotion": {
+      "status": "completed",
+      "elapsed_sec": 37.614,
+      "peak_rss_mb": 765.89,
+      "status_counts": {
+        "confident": 1,
+        "uncertain": 2
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start_ts": "00:00.59",
+      "end_ts": "00:02.59",
+      "start": 0.59,
+      "end": 2.59,
+      "duration": 2.0,
+      "en_text": "It's 11 o'clock.",
+      "hi_text": "11 बज गए हैं।",
+      "translation_status": "completed",
+      "speaker": "SPEAKER_00",
+      "speaker_status": "confident",
+      "speaker_overlaps": {
+        "SPEAKER_00": 1.012
+      },
+      "speaker_total_overlap_sec": 1.012,
+      "speaker_top_share": 1.0,
+      "speaker_stt_coverage": 0.506,
+      "speaker_note": null,
+      "emotion": "angry",
+      "raw_emotion": "angry",
+      "emotion_confidence": 0.9118,
+      "emotion_status": "confident",
+      "emotion_low_confidence": false,
+      "emotion_fallback_applied": false,
+      "emotion_note": null,
+      "emotion_scores": {
+        "neutral": 0.0342,
+        "happy": 0.0524,
+        "angry": 0.9118,
+        "sad": 0.0015
+      },
+      "emotion_window_status_counts": {
+        "confident": 1,
+        "uncertain": 0,
+        "skipped_short_or_silent": 0
+      },
+      "emotion_alignment_note": "single_window_matching_clamped_stt_segment",
+      "emotion_num_windows": 1,
+      "emotion_windows": [
+        {
+          "window_id": 0,
+          "start": 0.59,
+          "end": 2.59,
+          "duration": 2.0,
+          "emotion": "angry",
+          "raw_emotion": "angry",
+          "status": "confident",
+          "confidence": 0.9118,
+          "low_confidence": false,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.0342,
+            "happy": 0.0524,
+            "angry": 0.9118,
+            "sad": 0.0015
+          },
+          "owned_start": 0.59,
+          "owned_end": 2.59,
+          "effective_duration": 2.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start_ts": "00:02.59",
+      "end_ts": "00:04.59",
+      "start": 2.59,
+      "end": 4.59,
+      "duration": 2.0,
+      "en_text": "It's 11 o'clock.",
+      "hi_text": "11 बज गए हैं।",
+      "translation_status": "completed",
+      "speaker": "SPEAKER_01",
+      "speaker_status": "confident",
+      "speaker_overlaps": {
+        "SPEAKER_01": 0.745
+      },
+      "speaker_total_overlap_sec": 0.745,
+      "speaker_top_share": 1.0,
+      "speaker_stt_coverage": 0.3725,
+      "speaker_note": null,
+      "emotion": "neutral",
+      "raw_emotion": "neutral",
+      "emotion_confidence": 0.5442,
+      "emotion_status": "uncertain",
+      "emotion_low_confidence": true,
+      "emotion_fallback_applied": false,
+      "emotion_note": null,
+      "emotion_scores": {
+        "neutral": 0.5442,
+        "happy": 0.1781,
+        "angry": 0.2499,
+        "sad": 0.0278
+      },
+      "emotion_window_status_counts": {
+        "confident": 0,
+        "uncertain": 1,
+        "skipped_short_or_silent": 0
+      },
+      "emotion_alignment_note": "single_window_matching_clamped_stt_segment",
+      "emotion_num_windows": 1,
+      "emotion_windows": [
+        {
+          "window_id": 0,
+          "start": 2.59,
+          "end": 4.59,
+          "duration": 2.0,
+          "emotion": "neutral",
+          "raw_emotion": "neutral",
+          "status": "uncertain",
+          "confidence": 0.5442,
+          "low_confidence": true,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.5442,
+            "happy": 0.1781,
+            "angry": 0.2499,
+            "sad": 0.0278
+          },
+          "owned_start": 2.59,
+          "owned_end": 4.59,
+          "effective_duration": 2.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start_ts": "00:04.59",
+      "end_ts": "00:08.16",
+      "start": 4.59,
+      "end": 8.16,
+      "duration": 3.57,
+      "en_text": "It's 11 o'clock.",
+      "hi_text": "11 बज गए हैं।",
+      "translation_status": "completed",
+      "speaker": "SPEAKER_00",
+      "speaker_status": "dominant_with_overlap",
+      "speaker_overlaps": {
+        "SPEAKER_00": 0.793,
+        "SPEAKER_01": 0.115
+      },
+      "speaker_total_overlap_sec": 0.908,
+      "speaker_top_share": 0.8733,
+      "speaker_stt_coverage": 0.2221,
+      "speaker_note": "single_speaker_assigned_to_multi_speaker_stt_segment",
+      "emotion": "neutral",
+      "raw_emotion": "sad",
+      "emotion_confidence": 0.4664,
+      "emotion_status": "uncertain",
+      "emotion_low_confidence": true,
+      "emotion_fallback_applied": true,
+      "emotion_note": null,
+      "emotion_scores": {
+        "neutral": 0.3344,
+        "happy": 0.1929,
+        "angry": 0.0064,
+        "sad": 0.4664
+      },
+      "emotion_window_status_counts": {
+        "confident": 0,
+        "uncertain": 1,
+        "skipped_short_or_silent": 0
+      },
+      "emotion_alignment_note": "single_window_matching_clamped_stt_segment",
+      "emotion_num_windows": 1,
+      "emotion_windows": [
+        {
+          "window_id": 0,
+          "start": 4.59,
+          "end": 8.16,
+          "duration": 3.57,
+          "emotion": "neutral",
+          "raw_emotion": "sad",
+          "status": "uncertain",
+          "confidence": 0.4664,
+          "low_confidence": true,
+          "fallback_applied": true,
+          "note": null,
+          "scores": {
+            "neutral": 0.3344,
+            "happy": 0.1929,
+            "angry": 0.0064,
+            "sad": 0.4664
+          },
+          "owned_start": 4.59,
+          "owned_end": 8.16,
+          "effective_duration": 3.57
+        }
+      ]
+    }
+  ]
+}

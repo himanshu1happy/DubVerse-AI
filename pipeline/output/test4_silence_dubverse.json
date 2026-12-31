@@ -1,0 +1,40 @@
+{
+  "audio_file": "pipeline/input/test_silence.wav",
+  "audio_duration_sec": 2.0,
+  "pipeline_status": "no_speech_detected",
+  "master_timeline": "stt_segments",
+  "config": {
+    "threads": 4,
+    "num_speakers": -1,
+    "speaker_overlap_threshold": 0.55,
+    "min_speaker_overlap_sec": 0.1,
+    "min_speaker_coverage": 0.2,
+    "translation_model": "gemini-3.5-flash-lite",
+    "emotion_confidence_threshold": 0.55,
+    "emotion_window_sec": 5.0,
+    "emotion_window_overlap": 1.0
+  },
+  "total_elapsed_sec": 4.63,
+  "num_segments": 0,
+  "stages": {
+    "stt": {
+      "status": "no_speech_detected",
+      "elapsed_sec": 4.25,
+      "peak_rss_mb": null,
+      "segment_count": 0
+    },
+    "diarization": {
+      "status": "skipped",
+      "reason": "no_speech_detected"
+    },
+    "translation": {
+      "status": "skipped",
+      "reason": "no_speech_detected"
+    },
+    "emotion": {
+      "status": "skipped",
+      "reason": "no_speech_detected"
+    }
+  },
+  "segments": []
+}

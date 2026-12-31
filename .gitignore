@@ -51,6 +51,17 @@ emotion/output/*
 !emotion/output/test5_crema_happy.txt
 !emotion/output/test6_segments.json
 !emotion/output/test6_segments.txt
+pipeline/input/
+pipeline/work/
+pipeline/output/*
+!pipeline/output/test1_jfk_wav_dubverse.json
+!pipeline/output/test1_jfk_wav_dubverse.txt
+!pipeline/output/test2_jfk_mp3_dubverse.json
+!pipeline/output/test2_jfk_mp3_dubverse.txt
+!pipeline/output/test3_two_speaker_dubverse.json
+!pipeline/output/test3_two_speaker_dubverse.txt
+!pipeline/output/test4_silence_dubverse.json
+!pipeline/output/test4_silence_dubverse.txt
 stt/output/*.txt
 !stt/output/transcript_en.txt
 diarization/output/*

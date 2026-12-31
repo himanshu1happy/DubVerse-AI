@@ -1,0 +1,201 @@
+{
+  "audio_file": "diarization/input/test1_single_jfk.wav",
+  "audio_duration_sec": 11.0,
+  "pipeline_status": "completed",
+  "master_timeline": "stt_segments",
+  "config": {
+    "threads": 4,
+    "num_speakers": -1,
+    "speaker_overlap_threshold": 0.55,
+    "min_speaker_overlap_sec": 0.1,
+    "min_speaker_coverage": 0.2,
+    "translation_model": "gemini-3.5-flash-lite",
+    "emotion_confidence_threshold": 0.55,
+    "emotion_window_sec": 5.0,
+    "emotion_window_overlap": 1.0
+  },
+  "total_elapsed_sec": 31.31,
+  "num_segments": 2,
+  "stages": {
+    "stt": {
+      "status": "completed",
+      "elapsed_sec": 5.278,
+      "peak_rss_mb": null,
+      "segment_count": 2
+    },
+    "diarization": {
+      "status": "completed",
+      "elapsed_sec": 1.952,
+      "peak_rss_mb": 184.53,
+      "num_speakers": 1,
+      "turn_count": 4
+    },
+    "translation": {
+      "status": "completed",
+      "elapsed_sec": 7.087,
+      "peak_rss_mb": null,
+      "model": "gemini-3.5-flash-lite",
+      "segment_count": 2
+    },
+    "emotion": {
+      "status": "completed",
+      "elapsed_sec": 16.601,
+      "peak_rss_mb": 796.58,
+      "status_counts": {
+        "uncertain": 2
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start_ts": "00:00.00",
+      "end_ts": "00:08.00",
+      "start": 0.0,
+      "end": 8.0,
+      "duration": 8.0,
+      "en_text": "And so my fellow Americans, ask not what your country can do for you.",
+      "hi_text": "और मेरे प्यारे अमेरिकियों, यह मत पूछिए कि आपका देश आपके लिए क्या कर सकता है।",
+      "translation_status": "completed",
+      "speaker": "SPEAKER_00",
+      "speaker_status": "confident",
+      "speaker_overlaps": {
+        "SPEAKER_00": 5.097
+      },
+      "speaker_total_overlap_sec": 5.097,
+      "speaker_top_share": 1.0,
+      "speaker_stt_coverage": 0.6371,
+      "speaker_note": null,
+      "emotion": "neutral",
+      "raw_emotion": "angry",
+      "emotion_confidence": 0.5245,
+      "emotion_status": "uncertain",
+      "emotion_low_confidence": true,
+      "emotion_fallback_applied": true,
+      "emotion_note": null,
+      "emotion_scores": {
+        "neutral": 0.1349,
+        "happy": 0.3081,
+        "angry": 0.5245,
+        "sad": 0.0325
+      },
+      "emotion_window_status_counts": {
+        "confident": 1,
+        "uncertain": 1,
+        "skipped_short_or_silent": 0
+      },
+      "emotion_alignment_note": "aggregated_from_overlapping_windows_covering_stt_segment",
+      "emotion_num_windows": 2,
+      "emotion_windows": [
+        {
+          "window_id": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "duration": 5.0,
+          "emotion": "neutral",
+          "raw_emotion": "angry",
+          "status": "uncertain",
+          "confidence": 0.4545,
+          "low_confidence": true,
+          "fallback_applied": true,
+          "note": null,
+          "scores": {
+            "neutral": 0.158,
+            "happy": 0.3734,
+            "angry": 0.4545,
+            "sad": 0.0142
+          },
+          "owned_start": 0.0,
+          "owned_end": 4.5,
+          "effective_duration": 4.5
+        },
+        {
+          "window_id": 1,
+          "start": 4.0,
+          "end": 8.0,
+          "duration": 4.0,
+          "emotion": "angry",
+          "raw_emotion": "angry",
+          "status": "confident",
+          "confidence": 0.6145,
+          "low_confidence": false,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.1053,
+            "happy": 0.2242,
+            "angry": 0.6145,
+            "sad": 0.0561
+          },
+          "owned_start": 4.5,
+          "owned_end": 8.0,
+          "effective_duration": 3.5
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start_ts": "00:08.00",
+      "end_ts": "00:11.00",
+      "start": 8.0,
+      "end": 11.0,
+      "duration": 3.0,
+      "en_text": "Ask what you can do for your country.",
+      "hi_text": "बल्कि यह पूछिए कि आप अपने देश के लिए क्या कर सकते हैं।",
+      "translation_status": "completed",
+      "speaker": "SPEAKER_00",
+      "speaker_status": "confident",
+      "speaker_overlaps": {
+        "SPEAKER_00": 2.295
+      },
+      "speaker_total_overlap_sec": 2.295,
+      "speaker_top_share": 1.0,
+      "speaker_stt_coverage": 0.765,
+      "speaker_note": null,
+      "emotion": "neutral",
+      "raw_emotion": "angry",
+      "emotion_confidence": 0.4022,
+      "emotion_status": "uncertain",
+      "emotion_low_confidence": true,
+      "emotion_fallback_applied": true,
+      "emotion_note": null,
+      "emotion_scores": {
+        "neutral": 0.2428,
+        "happy": 0.3242,
+        "angry": 0.4022,
+        "sad": 0.0309
+      },
+      "emotion_window_status_counts": {
+        "confident": 0,
+        "uncertain": 1,
+        "skipped_short_or_silent": 0
+      },
+      "emotion_alignment_note": "single_window_matching_clamped_stt_segment",
+      "emotion_num_windows": 1,
+      "emotion_windows": [
+        {
+          "window_id": 0,
+          "start": 8.0,
+          "end": 11.0,
+          "duration": 3.0,
+          "emotion": "neutral",
+          "raw_emotion": "angry",
+          "status": "uncertain",
+          "confidence": 0.4022,
+          "low_confidence": true,
+          "fallback_applied": true,
+          "note": null,
+          "scores": {
+            "neutral": 0.2428,
+            "happy": 0.3242,
+            "angry": 0.4022,
+            "sad": 0.0309
+          },
+          "owned_start": 8.0,
+          "owned_end": 11.0,
+          "effective_duration": 3.0
+        }
+      ]
+    }
+  ]
+}

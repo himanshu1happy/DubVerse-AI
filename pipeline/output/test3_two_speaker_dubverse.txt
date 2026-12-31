@@ -1,0 +1,29 @@
+DubVerse AI — Phase 6 Integrated Pipeline Output
+Audio File       : pipeline/input/test_two_speakers_en.wav
+Audio Duration   : 8.674 s
+Pipeline Status  : completed
+Master Timeline  : stt_segments
+Segments         : 3
+Total Time       : 74.31 s
+Speaker Rule     : share >= 0.55, coverage >= 0.20 (heuristics)
+Emotion Rule     : conf >= 0.55, window=5.0s, overlap=1.0s
+
+--- Stage Status ---
+  stt         : completed (time=18.59s)
+  diarization : completed (time=4.48s, peak_rss=122.30 MiB)
+  translation : completed (time=12.97s)
+  emotion     : completed (time=37.61s, peak_rss=765.89 MiB)
+
+--- Combined Segments ---
+[00] [00:00.59 -> 00:02.59] (2.00s) | SPEAKER=SPEAKER_00 [confident] (overlaps: SPEAKER_00=1.012s)
+  EN : It's 11 o'clock.
+  HI : 11 बज गए हैं।
+  EMO: ANGRY [confident, conf=0.912] (windows=1)
+[01] [00:02.59 -> 00:04.59] (2.00s) | SPEAKER=SPEAKER_01 [confident] (overlaps: SPEAKER_01=0.745s)
+  EN : It's 11 o'clock.
+  HI : 11 बज गए हैं।
+  EMO: NEUTRAL [uncertain, conf=0.544] (windows=1)
+[02] [00:04.59 -> 00:08.16] (3.57s) | SPEAKER=SPEAKER_00 [dominant_with_overlap] (overlaps: SPEAKER_00=0.793s, SPEAKER_01=0.115s)
+  EN : It's 11 o'clock.
+  HI : 11 बज गए हैं।
+  EMO: NEUTRAL [uncertain, conf=0.466] (raw=sad -> fallback=neutral) (windows=1)

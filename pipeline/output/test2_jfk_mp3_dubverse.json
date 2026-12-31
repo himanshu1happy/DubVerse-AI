@@ -1,0 +1,159 @@
+{
+  "audio_file": "diarization/input/test1_single_jfk.mp3",
+  "audio_duration_sec": 11.0,
+  "pipeline_status": "completed",
+  "master_timeline": "stt_segments",
+  "config": {
+    "threads": 4,
+    "num_speakers": -1,
+    "speaker_overlap_threshold": 0.55,
+    "min_speaker_overlap_sec": 0.1,
+    "min_speaker_coverage": 0.2,
+    "translation_model": "gemini-3.5-flash-lite",
+    "emotion_confidence_threshold": 0.55,
+    "emotion_window_sec": 5.0,
+    "emotion_window_overlap": 1.0
+  },
+  "total_elapsed_sec": 25.99,
+  "num_segments": 1,
+  "stages": {
+    "stt": {
+      "status": "completed",
+      "elapsed_sec": 6.746,
+      "peak_rss_mb": null,
+      "segment_count": 1
+    },
+    "diarization": {
+      "status": "completed",
+      "elapsed_sec": 1.402,
+      "peak_rss_mb": 181.49,
+      "num_speakers": 1,
+      "turn_count": 4
+    },
+    "translation": {
+      "status": "completed",
+      "elapsed_sec": 4.548,
+      "peak_rss_mb": null,
+      "model": "gemini-3.5-flash-lite",
+      "segment_count": 1
+    },
+    "emotion": {
+      "status": "completed",
+      "elapsed_sec": 12.691,
+      "peak_rss_mb": 821.12,
+      "status_counts": {
+        "uncertain": 1
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "start_ts": "00:00.00",
+      "end_ts": "00:11.00",
+      "start": 0.0,
+      "end": 11.0,
+      "duration": 11.0,
+      "en_text": "And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country.",
+      "hi_text": "मेरे प्यारे अमेरिकियों, यह मत पूछिए कि आपका देश आपके लिए क्या कर सकता है, बल्कि यह पूछिए कि आप अपने देश के लिए क्या कर सकते हैं।",
+      "translation_status": "completed",
+      "speaker": "SPEAKER_00",
+      "speaker_status": "confident",
+      "speaker_overlaps": {
+        "SPEAKER_00": 7.324
+      },
+      "speaker_total_overlap_sec": 7.324,
+      "speaker_top_share": 1.0,
+      "speaker_stt_coverage": 0.6658,
+      "speaker_note": null,
+      "emotion": "neutral",
+      "raw_emotion": "angry",
+      "emotion_confidence": 0.4488,
+      "emotion_status": "uncertain",
+      "emotion_low_confidence": true,
+      "emotion_fallback_applied": true,
+      "emotion_note": null,
+      "emotion_scores": {
+        "neutral": 0.2097,
+        "happy": 0.2988,
+        "angry": 0.4488,
+        "sad": 0.0426
+      },
+      "emotion_window_status_counts": {
+        "confident": 1,
+        "uncertain": 2,
+        "skipped_short_or_silent": 0
+      },
+      "emotion_alignment_note": "aggregated_from_overlapping_windows_covering_stt_segment",
+      "emotion_num_windows": 3,
+      "emotion_windows": [
+        {
+          "window_id": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "duration": 5.0,
+          "emotion": "neutral",
+          "raw_emotion": "happy",
+          "status": "uncertain",
+          "confidence": 0.4048,
+          "low_confidence": true,
+          "fallback_applied": true,
+          "note": null,
+          "scores": {
+            "neutral": 0.2298,
+            "happy": 0.4048,
+            "angry": 0.3404,
+            "sad": 0.025
+          },
+          "owned_start": 0.0,
+          "owned_end": 4.5,
+          "effective_duration": 4.5
+        },
+        {
+          "window_id": 1,
+          "start": 4.0,
+          "end": 9.0,
+          "duration": 5.0,
+          "emotion": "angry",
+          "raw_emotion": "angry",
+          "status": "confident",
+          "confidence": 0.6123,
+          "low_confidence": false,
+          "fallback_applied": false,
+          "note": null,
+          "scores": {
+            "neutral": 0.1268,
+            "happy": 0.2057,
+            "angry": 0.6123,
+            "sad": 0.0551
+          },
+          "owned_start": 4.5,
+          "owned_end": 8.5,
+          "effective_duration": 4.0
+        },
+        {
+          "window_id": 2,
+          "start": 8.0,
+          "end": 11.0,
+          "duration": 3.0,
+          "emotion": "neutral",
+          "raw_emotion": "angry",
+          "status": "uncertain",
+          "confidence": 0.3825,
+          "low_confidence": true,
+          "fallback_applied": true,
+          "note": null,
+          "scores": {
+            "neutral": 0.3062,
+            "happy": 0.257,
+            "angry": 0.3825,
+            "sad": 0.0543
+          },
+          "owned_start": 8.5,
+          "owned_end": 11.0,
+          "effective_duration": 2.5
+        }
+      ]
+    }
+  ]
+}

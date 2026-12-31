@@ -1,0 +1,24 @@
+DubVerse AI — Phase 6 Integrated Pipeline Output
+Audio File       : diarization/input/test1_single_jfk.mp3
+Audio Duration   : 11.0 s
+Pipeline Status  : completed
+Master Timeline  : stt_segments
+Segments         : 1
+Total Time       : 25.99 s
+Speaker Rule     : share >= 0.55, coverage >= 0.20 (heuristics)
+Emotion Rule     : conf >= 0.55, window=5.0s, overlap=1.0s
+
+--- Stage Status ---
+  stt         : completed (time=6.75s)
+  diarization : completed (time=1.40s, peak_rss=181.49 MiB)
+  translation : completed (time=4.55s)
+  emotion     : completed (time=12.69s, peak_rss=821.12 MiB)
+
+--- Combined Segments ---
+[00] [00:00.00 -> 00:11.00] (11.00s) | SPEAKER=SPEAKER_00 [confident] (overlaps: SPEAKER_00=7.324s)
+  EN : And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+  HI : मेरे प्यारे अमेरिकियों, यह मत पूछिए कि आपका देश आपके लिए क्या कर सकता है, बल्कि यह पूछिए कि आप अपने देश के लिए क्या कर सकते हैं।
+  EMO: NEUTRAL [uncertain, conf=0.449] (raw=angry -> fallback=neutral) (windows=3)
+       - win[00] 0.000s -> 5.000s (owned=4.500s) | NEUTRAL [uncertain, conf=0.405] (raw=happy -> neutral)
+       - win[01] 4.000s -> 9.000s (owned=4.000s) | ANGRY [confident, conf=0.612]
+       - win[02] 8.000s -> 11.000s (owned=2.500s) | NEUTRAL [uncertain, conf=0.383] (raw=angry -> neutral)
