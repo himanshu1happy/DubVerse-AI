@@ -4,6 +4,7 @@
 .venv_translate/
 .venv_diarization/
 .venv_emotion/
+.venv_separation/
 venv/
 env/
 
@@ -64,6 +65,9 @@ pipeline/output/*
 !pipeline/output/test4_silence_dubverse.txt
 dubbing/input/
 dubbing/output/
+separation/input/
+separation/models/
+separation/output/
 stt/output/*.txt
 !stt/output/transcript_en.txt
 diarization/output/*
